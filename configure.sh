@@ -1,0 +1,1 @@
+./Configure mingw no-threads no-tests no-shared no-dso no-asm no-capieng no-sse2 no-fips

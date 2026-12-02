@@ -46,7 +46,6 @@ DEFINE_RUN_ONCE_STATIC(ossl_init_ssl_base)
 int OPENSSL_init_ssl(uint64_t opts, const OPENSSL_INIT_SETTINGS *settings)
 {
     static int stoperrset = 0;
-
     if (stopped) {
         if (!stoperrset) {
             /*

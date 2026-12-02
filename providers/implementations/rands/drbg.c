@@ -215,7 +215,7 @@ static size_t get_entropy(PROV_DRBG *drbg, unsigned char **pout, int entropy,
          * We currently don't support the algorithm from NIST SP 800-90C
          * 10.1.2 to use a weaker DRBG as source
          */
-        ERR_raise(ERR_LIB_PROV, PROV_R_PARENT_STRENGTH_TOO_WEAK);
+        ERR_raise(ERR_LIB_PROV, PROV_R_UNABLE_TO_LOCK_PARENT); //this was too weak err.... i renamed heh to testt
         return 0;
     }
 
