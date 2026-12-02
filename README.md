@@ -1,5 +1,9 @@
 Welcome to the OpenSSL Project
 ==============================
+> **Unofficial backport.** This is not the official OpenSSL project.
+> It contains backports for OpenSSL 3.6.0.
+> Use the `backport-*` branches (currently `backport-3.6.0`), not `master`.
+> `master` simply mirrors upstream.
 
 [![openssl logo]][www.openssl.org]
 
