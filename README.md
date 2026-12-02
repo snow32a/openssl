@@ -1,6 +1,6 @@
 Welcome to the OpenSSL Project
-(Backported for Windows NT4 RTM)
 ==============================
+## (Backported for Windows NT4 RTM!)
 
 [![openssl logo]][www.openssl.org]
 
@@ -11,8 +11,11 @@ Welcome to the OpenSSL Project
 [![Daily checks](https://github.com/openssl/openssl/actions/workflows/run-checker-daily.yml/badge.svg)](https://github.com/openssl/openssl/actions/workflows/run-checker-daily.yml)
 
 # Backport specific:
+
 Use ./configure.sh to configure
 Before building set your CROSS_COMPILE to your MinGW prefix
+
+# Information
 
 OpenSSL is a robust, commercial-grade, full-featured Open Source Toolkit
 for the TLS (formerly SSL), DTLS and QUIC protocols.
